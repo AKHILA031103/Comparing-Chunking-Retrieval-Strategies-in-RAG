@@ -1,6 +1,6 @@
 | Project Title | Name |
 |---|---|
-| Comparative Analysis of Chunking and Retrieval Strategies in a Retrieval-Augmented Generation (RAG) System | <!-- TODO: AKHILA MANGALGI --> |
+| Comparative Analysis of Chunking and Retrieval Strategies in a Retrieval-Augmented Generation (RAG) System | AKHILA MANGALGI |
 
 
 ---
